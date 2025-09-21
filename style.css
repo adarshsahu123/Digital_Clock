@@ -1,0 +1,70 @@
+/* --- General Body --- */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #000000, #0f0c29, #302b63);
+    font-family: 'Orbitron', sans-serif;
+    overflow: hidden;
+    color: #00ffff;
+    animation: bgPulse 10s infinite alternate;
+}
+
+@keyframes bgPulse {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Center Wrapper --- */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* --- Banner Text --- */
+.banner-text {
+    font-size: 2rem;
+    text-align: center;
+    background: linear-gradient(90deg, #00ffff, #ff00ff, #ffff00);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: textGlow 3s linear infinite alternate;
+}
+
+@keyframes textGlow {
+    0% { background-position: 0% 50%; text-shadow: 0 0 5px #00ffff; }
+    50% { background-position: 100% 50%; text-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff; }
+    100% { background-position: 0% 50%; text-shadow: 0 0 5px #ffff00; }
+}
+
+/* --- Clock Box --- */
+#clock {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #00ffff;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 25px 60px;
+    border-radius: 20px;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff, 0 0 60px #ffff00;
+    text-align: center;
+    letter-spacing: 3px;
+    animation: glowClock 2s ease-in-out infinite alternate;
+}
+
+/* --- Clock Glow Animation --- */
+@keyframes glowClock {
+    0% { box-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff, 0 0 60px #ffff00; }
+    50% { box-shadow: 0 0 40px #00ffff, 0 0 60px #ff00ff, 0 0 80px #ffff00; }
+    100% { box-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff, 0 0 60px #ffff00; }
+}
+
+/* --- Optional Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
